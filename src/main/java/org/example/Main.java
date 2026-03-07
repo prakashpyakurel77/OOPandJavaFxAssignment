@@ -34,7 +34,6 @@ public class Main extends Application {
         table.getColumns().addAll(idCol, firstCol, lastCol, deptCol, majorCol, emailCol);
         table.setItems(FXCollections.observableArrayList());
 
-        // ===== RIGHT FORM =====
         VBox form = new VBox(10);
 
         TextField firstName = new TextField();
