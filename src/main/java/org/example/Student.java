@@ -13,7 +13,6 @@ public class Student {
         this.name = new SimpleStringProperty(name);
         this.major = new SimpleStringProperty(major);
     }
-
     public IntegerProperty idProperty() {
         return id;
     }
